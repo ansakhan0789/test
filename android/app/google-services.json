@@ -1,0 +1,118 @@
+{
+  "project_info": {
+    "project_number": "422045634434",
+    "project_id": "fbase12-154a8",
+    "storage_bucket": "fbase12-154a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422045634434:android:d8401bb83d6b52647c899b",
+        "android_client_info": {
+          "package_name": "com.example.fbase12"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "422045634434-cbboc9tjaq2lkps05062b2enh158smrv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhHCUn4utsn7PJ_tJgTvpfvTC7VZxHUt8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "422045634434-cbboc9tjaq2lkps05062b2enh158smrv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "422045634434-d9tnkc9vlph012spqghm2mp7u1tn8esd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fbase12"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422045634434:android:02b42cf9821e70ce7c899b",
+        "android_client_info": {
+          "package_name": "com.example.test"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "422045634434-cbboc9tjaq2lkps05062b2enh158smrv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhHCUn4utsn7PJ_tJgTvpfvTC7VZxHUt8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "422045634434-cbboc9tjaq2lkps05062b2enh158smrv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "422045634434-d9tnkc9vlph012spqghm2mp7u1tn8esd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fbase12"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422045634434:android:028fbb26a606233d7c899b",
+        "android_client_info": {
+          "package_name": "com.example.todoapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "422045634434-cbboc9tjaq2lkps05062b2enh158smrv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhHCUn4utsn7PJ_tJgTvpfvTC7VZxHUt8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "422045634434-cbboc9tjaq2lkps05062b2enh158smrv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "422045634434-d9tnkc9vlph012spqghm2mp7u1tn8esd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fbase12"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
